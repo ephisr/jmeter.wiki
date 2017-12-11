@@ -10,6 +10,7 @@ jp@gc - JSON Path Extractor service_label
 
 ### JSR223 Sampler valid services only (units)
 
+``
 // strip the path from the service_ids
 service_ids_arr = vars.get("service_ids").replaceAll("\\\\/CAREBOOK\\\\/v3\\\\/organizations\\\\/2\\\\/episodes\\\\/services\\\\/","")
 //log.info(service_ids_arr)
@@ -36,3 +37,4 @@ for ( int x = 0 ; x < service_label_arr.length ; x++ ) {
 }
 
 vars.put("service_ids1",newList.toString())
+``
