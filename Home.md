@@ -3,10 +3,10 @@ Welcome to the jmeter wiki!
 
 jp@gc - JSON Path Extractor service_label
 * jp@gc - JSON Path Extractor service_label
-** $..episodeGroupLists[*].ui.text[*].value
+> $..episodeGroupLists[*].ui.text[*].value
 
 * jp@gc - JSON Path Extractor service_ids
-** $..episodeGroupLists[*].link.uri
+> $..episodeGroupLists[*].link.uri
 
 ### JSR223 Sampler valid services only (units)
 ``` groovy
