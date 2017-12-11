@@ -1,4 +1,4 @@
-Welcome to the jmeter wiki!
+# JSON Path Extractor two arrays converted to String Array and manipulated to output new Array:
 
 
 jp@gc - JSON Path Extractor service_label
